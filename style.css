@@ -31,17 +31,17 @@
   --text-preset-3-sm: 12px;
 
   /* @link https://utopia.fyi/clamp/calculator?a=375,432,20—24|14—16|12—14&p=text-preset */
-  --text-preset-20-24: clamp(
+  --text-preset-1: clamp(
     var(--text-preset-1-sm),
     -0.3947rem + 7.0175vw,
     var(--text-preset-1-lg)
   );
-  --text-preset-14-16: clamp(
+  --text-preset-2: clamp(
     var(--text-preset-2-sm),
     0.0526rem + 3.5088vw,
     var(--text-preset-2-lg)
   );
-  --text-preset-12-14: clamp(
+  --text-preset-3: clamp(
     var(--text-preset-3-sm),
     -0.0724rem + 3.5088vw,
     var(--text-preset-3-lg)
@@ -75,21 +75,21 @@ body {
   color: var(--gray-500);
   font-family: var(--font-sans);
   font-optical-sizing: auto;
-  font-weight: var(--text-weight-medium);
+  font-weight: var(--text-weight-extra-500);
   font-style: normal;
-  font-size: var(--text-preset-2-lg);
+  font-size: var(--text-preset-2);
   line-height: var(--line-height);
 }
 
 h2 {
   color: var(--slate-950);
-  font-size: var(--text-preset-1-lg);
+  font-size: var(--text-preset-1);
   font-weight: var(--text-weight-bold);
 }
 
 time {
   color: var(--gray-950);
-  font-size: var(--text-preset-3-lg);
+  font-size: var(--text-preset-3);
   display: block;
 }
 
@@ -101,6 +101,14 @@ picture {
 
 .flow > * + * {
   margin-block-start: var(--flow-space, 1em);
+}
+
+.cluster {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--cluster-space, var(--space-150));
+  justify-content: flex-start;
+  align-items: center;
 }
 
 .challenge-wrapper {
