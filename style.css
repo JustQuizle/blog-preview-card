@@ -41,11 +41,45 @@
   --radius-sm: 10px;
 }
 
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
 body {
+  background-color: var(--yellow);
+  color: var(--gray-500);
   font-family: var(--font-sans);
   font-optical-sizing: auto;
   font-weight: var(--text-weight-medium);
   font-style: normal;
   font-size: var(--text-preset-2);
   line-height: var(--line-height);
+}
+
+h2 {
+  color: var(--yellow);
+  font-weight: var(--text-weight-bold);
+  font-size: var(--text-preset-1);
+}
+
+img,
+picture {
+  max-width: 100%;
+  display: block;
+}
+
+.flow > * + * {
+  margin-block-start: var(--flow-space, 1em);
+}
+
+.challenge-wrapper {
+  --max-child-width: var(--max-width, 384px);
+
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+  padding: var(--space-300)
+    max(var(--space-300), calc(50% - var(--max-child-width) / 2));
 }
