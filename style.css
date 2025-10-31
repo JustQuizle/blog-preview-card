@@ -73,17 +73,17 @@
 
 body {
   background-color: var(--yellow);
-  color: var(--gray-950);
+  color: var(--gray-500);
   font-family: var(--font-sans);
   font-optical-sizing: auto;
-  font-weight: var(--text-weight-extra-500);
+  font-weight: var(--text-weight-medium);
   font-style: normal;
   font-size: var(--text-preset-2);
   line-height: var(--line-height);
 }
 
 h2 {
-  color: var(--slate-950);
+  color: var(--gray-950);
   font-size: var(--text-preset-1);
   font-weight: var(--text-weight-extra-bold);
 }
@@ -166,4 +166,14 @@ picture {
     object-fit: cover;
     border-radius: 50%;
   }
+}
+
+.label {
+  background-color: var(--yellow);
+  color: var(--gray-950);
+  font-size: var(--text-preset-3);
+  font-weight: var(--text-weight-extra-bold);
+  padding: var(--space-50) var(--space-150);
+  border-radius: var(--radius-xs);
+  width: fit-content;
 }
